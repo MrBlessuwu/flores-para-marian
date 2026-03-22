@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Marian 🌻</title>
+    <style>
+        /* --- PALETA DE COLORES ---
+           Fondo: #7878DD (Azul/Morado suave)
+           Carta/Detalles: #C7003E (Rojo carmesí)
+           Pétalos claros: #FCEE8C
+           Pétalos oscuros: #FFD238
+           Centro de flor: #FF9454 (Naranja)
+           Detalles mágicos: #40E0D0 (Turquesa)
+        */
+
+        body {
+            background: linear-gradient(135deg, #7878DD, #1a1a3a);
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        h1 {
+            color: #FCEE8C;
+            text-shadow: 2px 2px 8px #C7003E;
+            font-size: 3em;
+            margin-top: 40px;
+        }
+
+        .frases-lindas {
+            color: #40E0D0; /* Toque turquesa */
+            font-size: 1.2em;
+            font-style: italic;
+            margin-bottom: 50px;
+            text-shadow: 0 0 5px rgba(64, 224, 208, 0.5);
+        }
+
+        /* --- CONTENEDOR DEL RAMO --- */
+        .bouquet {
+            position: relative;
+            height: 350px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 50px;
+        }
+
+        .flower {
+            position: relative;
+            animation: sway 4s ease-in-out infinite alternate;
+        }
+
+        /* Posiciones para hacer un ramo frondoso */
+        .flower.left { transform: scale(0.8) rotate(-20deg) translateX(-60px); z-index: 1; }
+        .flower.center { z-index: 10; transform: translateY(-20px); }
+        .flower.right { transform: scale(0.8) rotate(20deg) translateX(60px); z-index: 1; }
+
+        .stem {
+            width: 12px;
+            height: 200px;
+            background: linear-gradient(to bottom, #40E0D0, #20b2aa); /* Tallo turquesa mágico */
+            position: absolute;
+            bottom: -180px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(64, 224, 208, 0.4);
+        }
+
+        .leaf {
+            position: absolute;
+            width: 50px;
+            height: 25px;
+            background-color: #40E0D0;
+            border-radius: 50% 0 50% 0;
+            box-shadow: 0 0 8px rgba(64, 224, 208, 0.5);
+        }
+        .leaf.left-leaf { left: -40px; top: 60px; transform: rotate(-30deg); }
+        .leaf.right-leaf { right: -40px; top: 100px; transform: rotate(30deg); border-radius: 0 50% 0 50%; }
+
+        .core {
+            width: 90px;
+            height: 90px;
+            background: radial-gradient(circle, #C7003E, #FF9454);
+            border-radius: 50%;
+            position: relative;
+            z-index: 10;
+            box-shadow: 0 0 25px rgba(199, 0, 62, 0.6);
+        }
+
+        .petal {
+            position: absolute;
+            width: 35px;
+            height: 110px;
+            background: linear-gradient(to bottom, #FCEE8C, #FFD238);
+            border-radius: 50% 50% 20% 20%;
+            top: -45px;
+            left: 27px;
+            transform-origin: 50% 90px;
+            z-index: 5;
+            box-shadow: 0 0 15px rgba(255, 210, 56, 0.6);
+        }
+
+        /* Generando los pétalos frondosos */
+        .petal:nth-child(1) { transform: rotate(0deg); }
+        .petal:nth-child(2) { transform: rotate(30deg); }
+        .petal:nth-child(3) { transform: rotate(60deg); }
+        .petal:nth-child(4) { transform: rotate(90deg); }
+        .petal:nth-child(5) { transform: rotate(120deg); }
+        .petal:nth-child(6) { transform: rotate(150deg); }
+        .petal:nth-child(7) { transform: rotate(180deg); }
+        .petal:nth-child(8) { transform: rotate(210deg); }
+        .petal:nth-child(9) { transform: rotate(240deg); }
+        .petal:nth-child(10) { transform: rotate(270deg); }
+        .petal:nth-child(11) { transform: rotate(300deg); }
+        .petal:nth-child(12) { transform: rotate(330deg); }
+
+        @keyframes sway {
+            0% { transform: rotate(-3deg); }
+            100% { transform: rotate(3deg); }
+        }
+
+        /* --- LA CARTA --- */
+        .letter-container {
+            background: rgba(199, 0, 62, 0.15); /* Fondo rojo carmesí translúcido */
+            backdrop-filter: blur(8px);
+            border: 2px solid #FF9454;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            margin: 80px auto 50px auto;
+            line-height: 1.8;
+            font-size: 1.2em;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+            color: #FCEE8C;
+            text-align: left;
+        }
+
+        .letter-container p {
+            margin: 0 0 15px 0;
+        }
+
+        .signature {
+            text-align: right;
+            font-weight: bold;
+            color: #40E0D0; /* Firma en turquesa */
+            font-size: 1.3em;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Feliz 21 de Marzo, Marian 💛</h1>
+    <div class="frases-lindas">Para la niña que ilumina mis días...</div>
+
+    <div class="bouquet">
+        <div class="flower left">
+            <div class="stem">
+                <div class="leaf left-leaf"></div>
+            </div>
+            <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+            <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+            <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+            <div class="core"></div>
+        </div>
+
+        <div class="flower center">
+            <div class="stem">
+                <div class="leaf left-leaf"></div>
+                <div class="leaf right-leaf"></div>
+            </div>
+            <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+            <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+            <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+            <div class="core"></div>
+        </div>
+
+        <div class="flower right">
+            <div class="stem">
+                <div class="leaf right-leaf"></div>
+            </div>
+            <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+            <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+            <div class="petal"></div><div class="petal"></div><div class="petal"></div><div class="petal"></div>
+            <div class="core"></div>
+        </div>
+    </div>
+
+    <div class="letter-container">
+        <p>Mi Marian,</p>
+        <p>Eres la mas hermosa, preciosa, linda, bella, personita que he conocido.</p>
+        <p>Aunque a veces te sienta lejos, quiero tenerte para toda la vida, en un hogar que ninguno de los 2 pudo tener, animales, plantas, incluso y tal vez algo nuestro, si sabes a lo que me refiero.</p>
+        <p>Gracias por tenerme paciencia, (y te recomiendo tenerme más jeje).</p>
+        <div class="signature">Siempre tuyo,<br>Roger.</div>
+    </div>
+
+</body>
+</html>
